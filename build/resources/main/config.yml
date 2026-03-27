@@ -1,0 +1,58 @@
+minPaperVersion: "1.19.0"
+maxTestedPaperVersion: "1.21.11"
+
+# Version cutoff for selecting modern adapter methods.
+defaultModernApiMinVersion: "1.21.10"
+
+# Modern adapter tries (UUID, String) method signatures.
+defaultModernMethodCandidates:
+  - "onPlayerJoin"
+  - "handleJoin"
+  - "trackJoin"
+
+# Legacy adapter tries (Player) method signatures.
+defaultLegacyMethodCandidates:
+  - "onPlayerJoin"
+  - "handleJoin"
+  - "trackJoin"
+
+# Fallback single-profile mode (used only when pluginProfiles is empty).
+targetPluginName: "BasePlugin"
+targetPluginAliases: []
+modernApiMinVersion: "1.21.10"
+modernMethodCandidates:
+  - "onPlayerJoin"
+  - "handleJoin"
+  - "trackJoin"
+legacyMethodCandidates:
+  - "onPlayerJoin"
+  - "handleJoin"
+  - "trackJoin"
+versionMappings: []
+
+advancedCompat:
+  enabled: true
+
+autoMap:
+  enabled: true
+  runOnStartup: true
+  restartAfterStartupAutoMap: true
+  restartAfterCommandAutoMap: false
+  restartCommand: "restart"
+  hardShutdownIfRestartCommandFails: false
+  maxMethodCandidates: 8
+  excludePlugins:
+    - "zSupportExtender"
+
+# Auto-generated and manual profiles both live here.
+# Each profile can also contain:
+#   versionMappings:
+#     - pluginVersion: "1.21.11"
+#       modernMethodCandidates: ["onPlayerJoin"]
+#       legacyMethodCandidates: ["onPlayerJoin"]
+pluginProfiles: []
+
+# Advanced hook profiles for complex plugins.
+# hooks[].event values: PLAYER_JOIN, PLAYER_QUIT, PLAYER_COMMAND
+# hooks[].signature values: PLAYER, UUID_NAME, PLAYER_AND_MESSAGE, MESSAGE_ONLY, NONE, AUTO
+advancedPluginProfiles: []

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img" aria-label="zSupportExtender banner">
+  <defs>
+    <linearGradient id="bannerBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04121d"/>
+      <stop offset="45%" stop-color="#0a3543"/>
+      <stop offset="100%" stop-color="#124939"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4fe3c1"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#ff7f50"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="700" fill="url(#bannerBg)"/>
+  <circle cx="1400" cy="110" r="160" fill="#ffffff" fill-opacity="0.08"/>
+  <circle cx="150" cy="620" r="190" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="1120" cy="530" r="260" fill="#ffffff" fill-opacity="0.05"/>
+
+  <rect x="88" y="90" width="16" height="520" fill="url(#accent)"/>
+
+  <g transform="translate(140,120)">
+    <rect x="0" y="0" width="430" height="430" rx="96" fill="#ffffff" fill-opacity="0.08"/>
+    <circle cx="215" cy="215" r="148" fill="none" stroke="url(#accent)" stroke-width="20"/>
+    <path d="M238 78 L154 225 H226 L200 340 L290 180 H232 Z" fill="#f4fffd"/>
+    <text x="215" y="390" text-anchor="middle" fill="#d6fff7" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700">
+      zSE
+    </text>
+  </g>
+
+  <text x="620" y="220" fill="#f5fffc" font-family="Segoe UI, Arial, sans-serif" font-size="104" font-weight="800">
+    zSupportExtender
+  </text>
+  <text x="620" y="298" fill="#d6fff3" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="500">
+    Version-Aware Auto Mapping Bridge
+  </text>
+  <text x="620" y="350" fill="#e9fffb" font-family="Consolas, Menlo, monospace" font-size="28">
+    Paper 1.19.0 to 1.21.11  |  pluginProfiles + versionMappings
+  </text>
+
+  <g transform="translate(620,410)">
+    <rect x="0" y="0" width="380" height="72" rx="14" fill="#ffffff" fill-opacity="0.16"/>
+    <text x="24" y="46" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">
+      /supportextender
+    </text>
+  </g>
+
+  <g transform="translate(1020,410)">
+    <rect x="0" y="0" width="420" height="72" rx="14" fill="#ffffff" fill-opacity="0.16"/>
+    <text x="24" y="46" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700">
+      /supportextender automap
+    </text>
+  </g>
+
+  <g transform="translate(620,500)">
+    <rect x="0" y="0" width="820" height="84" rx="16" fill="#ffffff" fill-opacity="0.12"/>
+    <text x="28" y="54" fill="#f4fffb" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600">
+      Checks plugin version -> creates custom method map -> applies latest-compatible bridge
+    </text>
+  </g>
+</svg>

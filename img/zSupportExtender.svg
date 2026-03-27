@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="zSupportExtender logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061523"/>
+      <stop offset="55%" stop-color="#0b3b4e"/>
+      <stop offset="100%" stop-color="#115b50"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4fe3c1"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#ff7f50"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#b9fff4"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1024" height="1024" rx="220" fill="url(#bg)"/>
+  <circle cx="512" cy="512" r="330" fill="none" stroke="url(#ring)" stroke-width="42"/>
+  <circle cx="512" cy="512" r="240" fill="#ffffff" fill-opacity="0.05"/>
+
+  <path d="M560 258 L376 560 H510 L458 768 L656 444 H528 Z" fill="url(#bolt)"/>
+
+  <rect x="198" y="820" width="628" height="96" rx="28" fill="#ffffff" fill-opacity="0.10"/>
+  <text x="512" y="882" text-anchor="middle" fill="#e7fff8" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700">
+    zSupportExtender
+  </text>
+</svg>

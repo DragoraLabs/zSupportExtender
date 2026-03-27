@@ -1,0 +1,16 @@
+name: zSupportExtender
+version: ${version}
+main: dev.example.supportextender.SupportExtenderPlugin
+api-version: '1.19'
+description: Cross-version adapter layer for optional plugin integration
+author: bettergaming716
+commands:
+  zsupportextender:
+    description: Show bridge profile status
+    usage: /zsupportextender [list [advanced]|automap [restart]]
+    aliases:
+      - supportextender
+permissions:
+  zsupportextender.admin:
+    description: Allows auto-map generation and restart control
+    default: op
